@@ -1,0 +1,3 @@
+pip install notebook ipywidgets pandas matplotlib
+pip freeze > requirements.txt
+jupyter notebook

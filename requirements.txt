@@ -1,0 +1,4 @@
+notebook
+ipywidgets
+pandas
+matplotlib
